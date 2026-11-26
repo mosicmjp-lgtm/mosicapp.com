@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "EQUIPO_APPLE.com.mosicsas.mosicapp"
+        ],
+        "components": [
+          {
+            "/": "/invitar*"
+          }
+        ],
+        "paths": [
+          "/invitar*"
+        ]
+      }
+    ]
+  }
+}
