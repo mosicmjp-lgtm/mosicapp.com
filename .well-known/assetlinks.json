@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "com.mosicsas.mosicapp",
       "sha256_cert_fingerprints": [
-        "HUELLA_SHA256_DE_GOOGLE_PLAY"
+        "6D:76:D0:DF:E2:4C:93:CC:D8:2E:55:D8:ED:18:B9:00:44:32:B7:F2:86:D0:43:D5:EA:80:5A:C6:D7:E7:7F:33",
+        "57:C7:A1:AF:DD:1C:17:2E:27:69:AA:A5:8D:F4:6E:07:12:4B:EE:9C:ED:09:EF:0C:1E:41:40:3B:0F:5C:8B:E5",
+        "C1:8C:D6:3B:81:D3:C2:D2:BE:2F:54:85:30:36:90:99:28:78:C1:30:7D:46:9A:DD:AC:F4:A6:4D:13:40:1E:52"
       ]
     }
   }
