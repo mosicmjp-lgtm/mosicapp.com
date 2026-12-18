@@ -61,11 +61,13 @@ table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-top:
 <tbody>
 <tr><td><strong>Cuenta y contacto</strong></td><td>Nombre, correo electrónico, teléfono, fecha de nacimiento y contraseña (la administra Firebase de forma cifrada; nosotros no la vemos).</td><td>Crear tu cuenta, comprobar tu edad y contactarte.</td></tr>
 <tr><td><strong>Documento de identidad</strong><br>(solo proveedores)</td><td>Número y foto de la cédula y selfie. Cuando aplica: licencia de conducción, tarjeta de propiedad, tarjeta profesional, registro o diploma.</td><td>Verificar la identidad y prevenir fraudes.</td></tr>
-<tr><td><strong>Ubicación GPS</strong></td><td>Ubicación precisa, solo con tu permiso. Ver la sección “Ubicación GPS”.</td><td>Mostrar negocios y proveedores cercanos, y prestar el servicio en el lugar correcto.</td></tr>
+<tr><td><strong>Ubicación aproximada y precisa</strong></td><td>Ubicación del celular (GPS y red), solo con tu permiso. Ver la sección “Ubicación GPS”.</td><td>Mostrar negocios y proveedores cercanos, y prestar el servicio en el lugar correcto.</td></tr>
 <tr><td><strong>Direcciones</strong></td><td>Las que guardas y las de cada servicio o pedido.</td><td>Prestar el servicio o entregar el pedido.</td></tr>
 <tr><td><strong>Fotos</strong></td><td>Foto de perfil, fotos de servicios y trabajos, de productos, las que envías por el chat y las que analizas con la Cámara IA.</td><td>Mostrar tu perfil y tu trabajo, comunicarte e identificar el servicio que necesitas.</td></tr>
 <tr><td><strong>Mensajes de chat</strong></td><td>Mensajes entre clientes, proveedores y negocios.</td><td>Comunicación, soporte, seguridad y solución de reclamos.</td></tr>
-<tr><td><strong>Reservas y transacciones</strong></td><td>Solicitudes de servicio, pedidos, precios, estados, calificaciones y reportes.</td><td>Operar la app, atender reclamos y cumplir obligaciones contables.</td></tr>
+<tr><td><strong>Reservas y transacciones</strong></td><td>Solicitudes de servicio, pedidos, precios, estados e historial de compras.</td><td>Operar la app, atender reclamos y cumplir obligaciones contables.</td></tr>
+<tr><td><strong>Calificaciones, reseñas y reportes</strong></td><td>Estrellas y comentarios que das o recibes, productos que publicas y reportes de seguridad o fraude que envías.</td><td>Mostrar la reputación de clientes y proveedores, mantener la calidad y atender reportes.</td></tr>
+<tr><td><strong>Búsquedas</strong></td><td>Lo que escribes en los buscadores de servicios y productos, y los resultados de la Cámara IA (qué identificó en la foto y qué buscó cerca de ti).</td><td>Mostrarte servicios, productos y negocios relacionados.</td></tr>
 <tr><td><strong>Pagos</strong></td><td>Monto, estado, referencia y medio de pago. Si guardas un medio de pago: su tipo, marca, últimos dígitos y un código de Wompi. Los proveedores que retiran dinero dan titular, cédula, banco y número de cuenta.</td><td>Cobrar, reembolsar y pagar a los proveedores.</td></tr>
 <tr><td><strong>Dispositivo</strong></td><td>Identificador para notificaciones, idioma, e identificador del dispositivo y dirección IP (estos dos convertidos en un código antifraude, no en texto legible).</td><td>Enviarte avisos y evitar cuentas duplicadas o fraudes.</td></tr>
 </tbody></table></div>
@@ -79,6 +81,8 @@ table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-top:
 <li><strong>Clientes:</strong> se usa mientras usas la app para mostrar negocios y proveedores cercanos, calcular distancias y ubicar el servicio que solicitas. También se comparte si tú la envías por el chat o desde el Centro de seguridad.</li>
 <li><strong>Proveedores:</strong> mientras estás “Disponible” y con la app abierta, actualizamos tu ubicación cada pocos minutos para ofrecerte solicitudes cercanas. Los clientes no ven tu posición exacta. Se borra cuando dejas de estar disponible en la app.</li>
 </ul>
+<p>Mosic puede usar tu <strong>ubicación aproximada</strong> (por red) o <strong>precisa</strong> (GPS), según el permiso que des en tu celular.</p>
+<p><strong>Direcciones convertidas en coordenadas:</strong> cuando escribes una dirección, el servicio de mapas de tu celular (Google en Android, Apple en iPhone) la convierte en coordenadas para ubicar el servicio. Ese servicio recibe el texto de la dirección.</p>
 <p>Mosic <strong>no rastrea tu ubicación en segundo plano</strong> ni la usa para publicidad. Puedes usar la app sin dar este permiso; algunas funciones de cercanía no estarán disponibles.</p>
 
 <h2 id="s5">5. Para qué usamos tus datos</h2>
@@ -89,6 +93,7 @@ table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-top:
 <li>Enviarte avisos sobre tus solicitudes, mensajes y pedidos.</li>
 <li>Verificar identidades, prevenir fraudes y atender reportes de acoso.</li>
 <li>Revisar que productos y mensajes cumplan las normas, incluso con herramientas automáticas.</li>
+<li>Responder tus búsquedas y analizar con inteligencia artificial las fotos que tomas con la Cámara IA.</li>
 <li>Dar soporte y mejorar la app.</li>
 <li>Cumplir obligaciones legales, contables y tributarias.</li>
 <li>Enviarte promociones, <strong>solo si las aceptas</strong> (puedes desactivarlas en Perfil → Notificaciones).</li>
@@ -107,7 +112,8 @@ table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-top:
 <tr><td><strong>Google Firebase</strong> (Google LLC)</td><td>Proveedor de infraestructura: aloja cuentas, base de datos, fotos y documentos, y ejecuta las funciones de la app.</td></tr>
 <tr><td><strong>Wompi</strong> (grupo Bancolombia)</td><td>Procesador de pagos: recibe los datos necesarios para cobrar con tarjeta, Nequi, Daviplata, PSE o Bancolombia.</td></tr>
 <tr><td><strong>Anthropic</strong> (Claude)</td><td>Inteligencia artificial: recibe el texto o la foto que se analiza en el asistente, la Cámara IA y la revisión automática de contenido.</td></tr>
-<tr><td><strong>Expo, Apple y Google</strong></td><td>Entregan las notificaciones; Apple y Google también muestran los mapas.</td></tr>
+<tr><td><strong>Expo, Apple y Google</strong></td><td>Entregan las notificaciones y convierten direcciones en coordenadas.</td></tr>
+<tr><td><strong>Google Maps</strong> (Google LLC)</td><td>Muestra el mapa en Android. Su SDK recibe de forma automática la dirección IP, el modelo y sistema del celular, registros de fallos, cómo mueves o acercas el mapa y un identificador propio, que Google usa para operar y mejorar sus servicios según su <a href="https://policies.google.com/privacy?hl=es">política de privacidad</a>. En iPhone el mapa es de Apple.</td></tr>
 <tr><td><strong>Autoridades</strong></td><td>Cuando la ley o una orden lo exige, o hay riesgo para la vida de alguien.</td></tr>
 </tbody></table></div>
 
@@ -155,7 +161,7 @@ table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-top:
 <p>Usamos conexiones cifradas (HTTPS), reglas que impiden ver datos de otros usuarios, almacenamiento privado para los documentos y verificación de pagos en el servidor. Ningún sistema es infalible: si un incidente afecta tus datos, te avisaremos y lo reportaremos a la SIC.</p>
 
 <h2 id="s14">14. Cambios y vigencia</h2>
-<p>Esta política rige desde el 10 de diciembre de 2026. Si hacemos cambios importantes, te avisaremos antes de que entren en vigencia. La versión vigente está siempre en <a href="https://mosicapp.com/privacy">mosicapp.com/privacy</a>.</p>
+<p>Esta política rige desde el 17 de diciembre de 2026. Si hacemos cambios importantes, te avisaremos antes de que entren en vigencia. La versión vigente está siempre en <a href="https://mosicapp.com/privacy">mosicapp.com/privacy</a>.</p>
 
 <h2 id="s15">15. Contacto</h2>
 <div class="caja"><p><strong>MOSIC S.A.S.</strong><br>Medellín, Colombia<br><a href="mailto:appmosic@gmail.com">appmosic@gmail.com</a></p></div>
